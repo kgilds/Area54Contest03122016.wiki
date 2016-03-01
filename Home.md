@@ -3,8 +3,7 @@ Welcome to the Area54Contest03122016 wiki!
 Date: 03/12/2016
 
 
-- [X] Contest Chair--Kevin Gilds
-- [x] for a checked checkbox
+- [x] Contest Chair--Kevin Gilds
 - [x ] Contest Master--John Morrow
 - [ ] Chief Judge
 - [ ] Timer 1
