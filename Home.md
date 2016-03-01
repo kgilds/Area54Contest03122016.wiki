@@ -4,6 +4,7 @@ Date: 03/12/2016
 
 
 - [X] Contest Chair--Kevin Gilds
+- [x] for a checked checkbox
 - [X ] Contest Master--John Morrow
 - [ ] Chief Judge
 - [ ] Timer 1
