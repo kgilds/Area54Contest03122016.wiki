@@ -13,8 +13,8 @@ Date: 03/12/2016
 - [ ] Ballot Counter 1
 - [ ] Ballot Counter 2
 - [ ] Ballot Counter 3
-- [] Judge--Confidential
-- [] Judge--Confidential
+- [ ] Judge--Confidential
+- [ ] Judge--Confidential
 - [ ] Judge
 - [ ] Judge
 - [ ] Judge
