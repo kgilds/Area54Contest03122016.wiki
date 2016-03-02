@@ -9,7 +9,7 @@ Welcome to the Area54Contest03122016 wiki!
 [Google Map](https://www.google.com/maps/place/Keiser+University/@28.0765171,-81.9827127,17z/data=!3m1!4b1!4m2!3m1!1s0x88dd47663f312a5d:0x80af0c6557148892)
 
 ### Time: Doors open at 10: 00 AM
-    Gavel falls at 10:30 AM
+### Gavel falls at 10:30 AM
 
 
 ## International Speech Contest
