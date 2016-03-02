@@ -31,7 +31,7 @@ Time: Doors open at 10: 00 AM
 * Wade Altman
 * Heather Hammock
 
-
+## Functionaires
 
 - [x] Contest Chair--Kevin Gilds  
 - [x] Contest Master--John Morrow
