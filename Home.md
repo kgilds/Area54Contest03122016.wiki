@@ -14,7 +14,7 @@ Time: Doors open at 10: 00 AM
 
 ## International Speech Contest
 
-## Contestants
+### Contestants
 
 * Mark Gai
 * Verna McKelvin
@@ -24,10 +24,13 @@ Time: Doors open at 10: 00 AM
 
 ## Table Topics Contest
 
+### Contestants
+
 * Bill Mellas
 * David James
 * Wade Altman
 * Heather Hammock
+
 
 
 - [x] Contest Chair--Kevin Gilds  
