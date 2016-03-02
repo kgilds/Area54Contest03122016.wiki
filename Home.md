@@ -12,6 +12,23 @@ Time: Doors open at 10: 00 AM
       Gavel falls at 10:30 AM
 
 
+## International Speech Contest
+
+## Contestants
+
+* Mark Gai
+* Verna McKelvin
+* Robert Stover
+* Nate Guteras
+
+
+## Table Topics Contest
+
+* Bill Mellas
+* David James
+* Wade Altman
+* Heather Hammock
+
 
 - [x] Contest Chair--Kevin Gilds  
 - [x] Contest Master--John Morrow
