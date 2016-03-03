@@ -3,7 +3,7 @@
 
 - [ ]  Agenda: Kevin Gilds
 - [X]  Trophies: Kevin Gilds will order by Thursday 03/03/2016
-- [ ] Pick up Trophies 03/11/2016
+- [ ] Pick up Trophies 03/11/2016--John or Lana
 - [ ] Certificates--
 - [ ] Printing--
 - [ ] Role Recruitment--On going
