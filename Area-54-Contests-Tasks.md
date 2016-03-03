@@ -6,3 +6,17 @@
 - [ ] Certificates--
 - [ ] Printing--
 - [ ] Role Recruitment--On going
+
+
+# Food Assignments
+
+* Lakeland club-donuts, muffins, snacks, etc.
+
+* Plant City club-coffee & juice
+
+* Something to Talk About club-fruit
+
+* Florida Southern Club-bottles of water
+
+* Lana:  will bring plates, cups, silverware, and napkinsJ
+
